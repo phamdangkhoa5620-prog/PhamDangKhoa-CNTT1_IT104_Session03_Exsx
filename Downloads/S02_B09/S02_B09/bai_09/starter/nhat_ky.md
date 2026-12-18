@@ -1,18 +1,20 @@
-# Nhật ký giữ - sửa - loại bỏ: phần mở rộng "Câu hỏi thường gặp"
+# Nhật ký giữ - sửa - loại bỏ: Phần mở rộng "Câu hỏi thường gặp"
 
-Họ tên: ...
-Lớp: ...
+**Họ tên:** Phạm Đăng Khoa  
+**Lớp:** CNTT1
 
-Chỉ làm tệp này nếu bạn làm phần mở rộng (mục 6 của đề). Đặt tệp cạnh `index.html`, trong thư mục `starter`.
-Mỗi dòng là một đoạn mã do AI viết mà bạn đã soát. Ít nhất 3 dòng, trong đó ít nhất 1 dòng "Sửa" hoặc "Loại bỏ" nếu AI viết điều không hợp phạm vi của buổi (nếu không thấy điều phải sửa, ghi rõ bạn đã kiểm bằng cách nào).
-Cột bằng chứng ghi điều công cụ báo hoặc số đo bạn đọc được: tên mục của script, thông báo của trình kiểm W3C, điều thấy ở Thẻ Elements.
+Chỉ tạo tệp này nếu bạn làm phần mở rộng (mục 6 của đề tài). Đặt cạnh tệp `index.html`, trong thư mục `starter`.
 
-| Đoạn mã AI viết | Quyết định | Lý do | Bằng chứng |
+Mỗi dòng là một đoạn mã do AI viết mà bạn đã kiểm soát. Ít nhất 3 dòng, trong đó ít nhất 1 dòng có quyết định **Sử dụng**, **Sửa** hoặc **Loại bỏ** nếu AI viết điều chỉnh không hợp lý phạm vi của phiên (nếu không tìm thấy điều chỉnh, hãy nêu rõ bạn đã kiểm tra bằng cách nào).
+
+Cột bằng chứng chỉ ghi công cụ hoặc số đo mà bạn đã đọc: mục tên của tập lệnh, thông báo của trình kiểm tra W3C, hoặc điều được tìm thấy ở bảng Elements.
+
+| **Đoạn mã AI** | **Quyết định** | **Lý do** | **Bằng chứng** |
 |---|---|---|---|
-| Tiêu đề của mục "Câu hỏi thường gặp" | Giữ | Cùng cấp với mục "Đăng ký" | Script: mục "Dàn ý của trang khớp với đề" đạt |
-| ... | Giữ, Sửa hoặc Loại bỏ | ... | ... |
-| ... | Giữ, Sửa hoặc Loại bỏ | ... | ... |
+| Tiêu đề của mục "Câu hỏi thường gặp" | Sử dụng | Cùng cấp với mục "Đăng ký". | Kịch bản: mục "Dàn ý của trang trận đấu" đạt. |
+| Giải chạy bắt đầu vào lúc mấy giờ? | Sử dụng | Nội dung câu trả lời đúng với giờ xuất phát trong bài. | Mục "Thông tin chung" ghi giờ xuất phát là 6 giờ 30. |
+| Cần chuẩn bị những gì? | Sử dụng | Câu trả lời ngắn gọn, đúng với danh sách các vật dụng cần chuẩn bị. | Mục "Chuẩn bị" có 3 vật dụng cần mang theo. |
 
 ## Câu lệnh đã gửi cho AI
 
-(Dán nguyên văn câu lệnh bạn đã gửi cho AI vào đây.)
+> Viết ra những câu hỏi thường gặp để sửa, nêu lý do và bằng chứng dựa trên nội dung HTML.
